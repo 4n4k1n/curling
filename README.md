@@ -8,7 +8,7 @@ Streams a video as ASCII art over HTTP. Connect with `curl` — no browser neede
 curl localhost
 ```
 
-Place `video.mp4` in `video.mp4`. If missing, a test pattern is generated via ffmpeg.
+Place the video in `video.mp4/video.mp4`. If missing, a test pattern is generated via ffmpeg.
 
 ## How it works
 
